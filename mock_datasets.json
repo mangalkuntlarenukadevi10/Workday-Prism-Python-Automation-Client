@@ -1,0 +1,16 @@
+[
+  {
+    "name": "Employee_Data",
+    "type": "Derived",
+    "last_modified": "2025-09-21",
+    "rows": 10000,
+    "columns": ["Worker_ID", "Name", "Department", "Salary", "Hire_Date"]
+  },
+  {
+    "name": "Payroll_Records",
+    "type": "Base",
+    "last_modified": "2025-09-20",
+    "rows": 5000,
+    "columns": ["Worker_ID", "Pay_Period", "Gross_Pay", "Deductions", "Net_Pay"]
+  }
+]

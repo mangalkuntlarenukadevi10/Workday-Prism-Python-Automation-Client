@@ -1,0 +1,23 @@
+Metadata-Version: 2.4
+Name: prism
+Version: 0.3.0
+Summary: Python API client to load data into Prism.
+Home-page: https://github.com/Workday/prism-python
+Author: Curtis Hampton, Mark Waldron, Jacinta Corbett, Mark Greynolds
+Author-email: CurtLHampton@gmail.com
+Keywords: prism
+Classifier: Programming Language :: Python :: 3.9
+License-File: LICENSE
+Requires-Dist: click>=6
+Requires-Dist: requests<3,>=2.20.0
+Provides-Extra: dev
+Requires-Dist: pytest; extra == "dev"
+Dynamic: author
+Dynamic: author-email
+Dynamic: classifier
+Dynamic: home-page
+Dynamic: keywords
+Dynamic: license-file
+Dynamic: provides-extra
+Dynamic: requires-dist
+Dynamic: summary
